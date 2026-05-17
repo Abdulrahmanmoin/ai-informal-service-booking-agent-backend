@@ -1,0 +1,13 @@
+[project]
+name = "ai-service-orchestrator"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "alembic>=1.18.4",
+    "asyncpg>=0.31.0",
+    "fastapi>=0.136.1",
+    "psycopg[binary]>=3.3.4",
+    "pydantic-settings>=2.14.1",
+    "sqlmodel>=0.0.38",
+    "uvicorn[standard]>=0.47.0",
+]
