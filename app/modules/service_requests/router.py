@@ -7,7 +7,7 @@ from app.modules.users.models import User
 from . import crud, schemas
 from app.modules.matching.services import run_matching_for_request
 
-router = APIRouter()
+router = APIRouter(prefix="/api/v1/service-requests", tags=["service-requests"])
 
 @router.post("/", response_model=schemas.ServiceRequestResponse, status_code=status.HTTP_201_CREATED)
 async def create_service_request(
